@@ -119,8 +119,8 @@ export default function RootLayout({
                   }
                 } catch (err) {}
 
-                // 3. Redirecionamento instantâneo
-                window.location.href = targetHref;
+                // 3. Redirecionamento com atraso curto para garantir envio do InitiateCheckout
+                setTimeout(function () { window.location.href = targetHref; }, 400);
               }
             }, true);
           `}
